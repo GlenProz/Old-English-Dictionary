@@ -1,0 +1,20 @@
+[project]
+name = "old-english-dictionary"
+version = "0.1.0"
+description = "Open-source Old English lexical spine and post-1066 attestation explorer"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [
+  { name = "Glen Prozanski" }
+]
+dependencies = []
+
+[dependency-groups]
+dev = [
+  "pytest>=8.3.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
