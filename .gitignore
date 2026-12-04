@@ -1,0 +1,29 @@
+# Secrets & environment
+.env
+.env.*
+*.pem
+*.key
+
+# Python / Node / Build caches
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+build/
+.next/
+.vite/
+
+# Large working media & master databases (keep masters in D:\Old-English-Dictionary_Media\)
+*.sqlite
+*.sqlite3
+*.db
+*.zip
+*.tar.gz
+*.7z
+data/raw/
+data/large/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
